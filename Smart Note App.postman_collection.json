@@ -1,0 +1,333 @@
+{
+  "info": {
+    "_postman_id": "5cb9dc58-5101-4cd3-9902-0cc14a759e55",
+    "name": "Smart Note App",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "22119994"
+  },
+  "item": [
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"youssef\",\r\n    \"email\": \"seddek076@gmail.com\",\r\n    \"password\":\"Youssef@123\",\r\n    \"cPassword\":\"Youssef@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"seddek076@gmail.com\",\r\n    \"password\":\"Youssef@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "logout",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMThlMzQzZmY4YzQ0NmMzYzYwODg5NiIsImlzTG9nZ2VkSW4iOnRydWUsImlhdCI6MTc4MDA1ODg1NCwiZXhwIjoxNzgwMTQ1MjU0fQ.jkZ5L0hHn7xjVnCxmZzFkB-IPtZAOJApvpY5fsgP5YLtD4R803xctPYTcIr1fX9Th-WIDePPBa_HozUHKlKlDxQPZsxADjdmrgufvCnyJsV5l4UhMKsQOoawmEHSMODYcgkH3UZm271YLt3AEXnvuYwiSYiAWYUDPDXakM3J8GEjwnSLAW26_9P_fyLhLITWgrN00hT7E2dOhuypeRZCOhbhffFVlwG07fn9TAbQNTQmV1wwJ6NimVCfTpFnkfSFZETdKwwrDiNKB3Y_BlJgXOYq7b_Pa4ArV6daBZgir0xcbSKjilchTym1S9q2o7SEDaQ1-id4eIUoH7pFQ5k1CQ",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"seddek076@gmail.com\",\r\n    \"password\":\"Youssef@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/logout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload-profile-pic",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWM1ZjFjZjEyY2U3YjJlZDllMDEyNyIsImlzTG9nZ2VkSW4iOnRydWUsImlhdCI6MTc4MDI0NDQ2NCwiZXhwIjoxNzgwMzMwODY0fQ.RFKUDvvKdUnySJPxUpx0PPAp6nX_sx2KgvOZ4_0sm3525LVHoN-ufqrPI68qwBXZGNIKh68cFk3ucVwoCBqilm_rBOCbaYt9ty_HpQZORNabILYki29gNo3SOTKWT5XeaD3FYBtbmwaBWFZHggPz-wpkmWue0RwesazedCjB6h_F3MJ6qQD_SI1zOu5sEDBXgp8TSsQKSr56wzq23KFYRDVpQyHPVQS2-AVt0iW8SDRPcaPpGNDqLxRcQCOtVipb97Mbnp105btrS82axhEU8fWmZd0PSz0tFyW_jhJDPFSj54-WXPQMniTE7isi4tbFvKZTxzXpTET3LxQ8X9gCtA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "964c167b-6a91-4afa-b3c4-1793e6eb7a30",
+                  "src": "/C:/Users/ym658/OneDrive/Pictures/Screenshot 2025-01-24 053108.png"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/upload-profile-pic",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "upload-profile-pic"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "forget-password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"seddek076@gmail.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/forgot-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "forgot-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "reset-password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"seddek076@gmail.com\",\r\n    \"otp\": \"978034\", \r\n    \"newPassword\": \"Joooooo123\",\r\n    \"cNewPassword\":\"Joooooo123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/reset-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "reset-password"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Notes",
+      "item": [
+        {
+          "name": "create note",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMTlmZDk4NmM0ZGViMWU2ZDM2MTMxNCIsImlzTG9nZ2VkSW4iOnRydWUsImlhdCI6MTc4MDA5MTk1NiwiZXhwIjoxNzgwMTc4MzU2fQ.DAztlBVDzUqtee156hYDSER_biAifCd9Tswkrtom2Oolnwjc7MCDlAkFGovspY9Xz0KA9_767eDT810pS-LYIgEbuRcmR1cy4s_CFNBtzyMfS7zYPAuWBhb5u0ZLx0kSnm29OuaPbfiWCRDFAme4SnjbjJNs6KShhSbDzsBlNbYJGHXuk0-yWjyhQJwcrCq414MpvJ9wLFS8JklWESB6qMpmzHkr-KQdYaN1AmaScavCb0lXOxRdrVPvzcnXrTq4Y9EQ3JUj96t3MjH1ktF5FqUFPGTe0CRnDfadw5aCgel8N7eGvYC9q86ZPCy_mebuVckwH5nJj9q2z-yLd7r9Nw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\":\"meeting\",\r\n    \"content\":\"Today we discussed...\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/note/create",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "note",
+                "create"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete note by Id",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMTlmZDk4NmM0ZGViMWU2ZDM2MTMxNCIsImlzTG9nZ2VkSW4iOnRydWUsImlhdCI6MTc4MDA5MTk1NiwiZXhwIjoxNzgwMTc4MzU2fQ.DAztlBVDzUqtee156hYDSER_biAifCd9Tswkrtom2Oolnwjc7MCDlAkFGovspY9Xz0KA9_767eDT810pS-LYIgEbuRcmR1cy4s_CFNBtzyMfS7zYPAuWBhb5u0ZLx0kSnm29OuaPbfiWCRDFAme4SnjbjJNs6KShhSbDzsBlNbYJGHXuk0-yWjyhQJwcrCq414MpvJ9wLFS8JklWESB6qMpmzHkr-KQdYaN1AmaScavCb0lXOxRdrVPvzcnXrTq4Y9EQ3JUj96t3MjH1ktF5FqUFPGTe0CRnDfadw5aCgel8N7eGvYC9q86ZPCy_mebuVckwH5nJj9q2z-yLd7r9Nw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/note/delete/6a1a0ccec10150f2aae410df",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "note",
+                "delete",
+                "6a1a0ccec10150f2aae410df"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "all notes",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWM1ZjFjZjEyY2U3YjJlZDllMDEyNyIsImlzTG9nZ2VkSW4iOnRydWUsImlhdCI6MTc4MDM0OTExMiwiZXhwIjoxNzgwNDM1NTEyfQ.J7H7zPPO-muCntAIUXuhdHWzeEzZOTN5Jh60oxhAquM13_YixoxzCCEkD1UFM2NoJeQRmpnqhfIHRz79GiF6OjBU2fbTXEsMyaCMIaqRGAvbKRMDvdofxAXxBuUYkBFnSy1HfJHaYByBMilKTQWxS3O-WBa3x44Jo_eHiMBxEWOduEjVdnyedO8Rpkn9H_cwl_ciLHpLFcof4d5v7fC5UGMGdths21U1JIRxRsOCjIkMb6LzFDnCQkb3KR7pfJKpytBUAJiBDRvo-kidmNRF-BB1JQvpVt3BlrDzRI8tWCGC97GnY1VFDPlkUmV9aWpXc9xqLpte1-R7l4hS6e-7Fg",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "graphql",
+              "graphql": {
+                "query": "{\r\n  notes(\r\n    page: 2\r\n    limit: 5\r\n  ) {\r\n    title,\r\n    owner{name}\r\n\r\n  }\r\n}",
+                "variables": ""
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/graphql",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "graphql"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
